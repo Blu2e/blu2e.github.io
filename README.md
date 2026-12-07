@@ -26,7 +26,6 @@ Security Research & Penetration Testing
 
 # 3. RESEARCH & PROJECTS
  - OWASP Juice Shop Security Assessment
- - Mystery Shorts - Python Project(중단)
  - PortSwigger Web Security Academy 학습
 
 # 4. CAREER DIRECTION
